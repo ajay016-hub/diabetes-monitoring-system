@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Diabetes Prediction</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="module.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h2>
+<i class="fa-solid fa-brain"></i>
+Diabetes Risk Prediction
+</h2>
+
+<div class="card prediction-card">
+
+<label>Glucose</label>
+<input id="glucose" type="number" placeholder="Enter glucose level">
+
+<label>Blood Pressure</label>
+<input id="bp" type="number" placeholder="Enter blood pressure">
+
+<label>BMI</label>
+<input id="bmi" type="number" placeholder="Enter BMI">
+
+<label>Insulin</label>
+<input id="insulin" type="number" placeholder="Enter insulin level">
+
+<label>Age</label>
+<input id="age" type="number" placeholder="Enter age">
+
+<button class="submit-btn" onclick="runPrediction()">
+<i class="fa-solid fa-robot"></i>
+Predict Risk
+</button>
+
+<div class="result-box" id="result">
+
+Prediction result will appear here
+
+</div>
+
+</div>
+
+<button class="dashboard-btn" onclick="goDashboard()">
+<i class="fa-solid fa-arrow-left"></i>
+Go to Dashboard
+</button>
+
+</div>
+
+<script src="prediction.js"></script>
+
+<script>
+
+function goDashboard(){
+window.location.href="dashboard.html";
+}
+
+</script>
+
+</body>
+
+</html>

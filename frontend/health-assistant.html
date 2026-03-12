@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Health Assistant</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="module.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h2>
+<i class="fa-solid fa-user-doctor"></i>
+Personal Health Assistant
+</h2>
+
+<div class="card assistant-card">
+
+<p class="assistant-info">
+Analyze your latest health record and receive personalized advice.
+</p>
+
+<button class="submit-btn" onclick="getAdvice()">
+<i class="fa-solid fa-stethoscope"></i>
+Analyze My Health
+</button>
+
+<div class="assistant-result" id="result">
+
+Health advice will appear here.
+
+</div>
+
+</div>
+
+<button class="dashboard-btn" onclick="goDashboard()">
+<i class="fa-solid fa-arrow-left"></i>
+Go to Dashboard
+</button>
+
+</div>
+
+<script src="assistant.js"></script>
+
+<script>
+function goDashboard(){
+window.location.href="dashboard.html";
+}
+</script>
+
+</body>
+
+</html>

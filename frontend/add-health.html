@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Add Health Data</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="module.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h2>
+<i class="fa-solid fa-heart-pulse"></i>
+Add Health Data
+</h2>
+
+<div class="card form-card">
+
+<label>Glucose Level</label>
+<input id="glucose" type="number" placeholder="Enter glucose level">
+
+<label>Blood Pressure</label>
+<input id="bp" type="number" placeholder="Enter blood pressure">
+
+<label>BMI</label>
+<input id="bmi" type="number" placeholder="Enter BMI">
+
+<label>Insulin</label>
+<input id="insulin" type="number" placeholder="Enter insulin level">
+
+<label>Age</label>
+<input id="age" type="number" placeholder="Enter age">
+
+<button onclick="addHealthData()" class="submit-btn">
+<i class="fa-solid fa-paper-plane"></i>
+Submit Health Data
+</button>
+
+</div>
+
+<button class="dashboard-btn" onclick="goDashboard()">
+<i class="fa-solid fa-arrow-left"></i>
+Back to Dashboard
+</button>
+
+</div>
+
+<script src="health.js"></script>
+
+<script>
+
+function goDashboard(){
+window.location.href = "dashboard.html";
+}
+
+</script>
+
+</body>
+
+</html>

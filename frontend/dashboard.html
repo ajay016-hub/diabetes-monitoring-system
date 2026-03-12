@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Diabetes Monitoring Dashboard</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2>
+<i class="fa-solid fa-heart-pulse"></i>
+Diabetes Monitoring Dashboard
+</h2>
+
+<button onclick="logout()">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</button>
+
+</nav>
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card" onclick="openPage('add-health.html')">
+<i class="fa-solid fa-notes-medical icon"></i>
+<h3>Add Health Data</h3>
+<p>Enter glucose, blood pressure and BMI.</p>
+</div>
+
+<div class="card" onclick="openPage('trend.html')">
+<i class="fa-solid fa-chart-line icon"></i>
+<h3>Trend Graph</h3>
+<p>View glucose trend visualization.</p>
+</div>
+
+<div class="card" onclick="openPage('history.html')">
+<i class="fa-solid fa-clock-rotate-left icon"></i>
+<h3>View History</h3>
+<p>Check previous health records.</p>
+</div>
+
+<div class="card" onclick="openPage('prediction.html')">
+<i class="fa-solid fa-brain icon"></i>
+<h3>Prediction</h3>
+<p>Predict diabetes risk using ML.</p>
+</div>
+
+<div class="card" onclick="openPage('health-assistant.html')">
+<i class="fa-solid fa-user-doctor icon"></i>
+<h3>Health Assistant</h3>
+<p>Get personalized health advice.</p>
+</div>
+
+<div class="card" onclick="openPage('doctors.html')">
+<i class="fa-solid fa-stethoscope icon"></i>
+<h3>Doctor Consultation</h3>
+<p>View doctors and book appointments.</p>
+</div>
+
+<div class="card" onclick="openPage('appointments.html')">
+<i class="fa-solid fa-calendar-check icon"></i>
+<h3>My Appointments</h3>
+<p>Track booked consultations.</p>
+</div>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Doctor Consultation</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="module.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="page-container">
+
+<h2>
+<i class="fa-solid fa-stethoscope"></i>
+Doctor Consultation
+</h2>
+
+<div class="card">
+
+<button class="submit-btn" onclick="loadDoctors()">
+<i class="fa-solid fa-user-doctor"></i>
+Load Available Doctors
+</button>
+
+</div>
+
+<div class="doctor-grid" id="doctorList">
+
+<!-- doctor cards will appear here -->
+
+</div>
+
+<button class="dashboard-btn" onclick="goDashboard()">
+<i class="fa-solid fa-arrow-left"></i>
+Go to Dashboard
+</button>
+
+</div>
+
+<script src="doctor.js"></script>
+
+<script>
+function goDashboard(){
+window.location.href="dashboard.html";
+}
+</script>
+
+</body>
+
+</html>
